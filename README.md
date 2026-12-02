@@ -1,3 +1,5 @@
+> **Temporary mirror** of [microsoft/onnxruntime-swift-package-manager](https://github.com/microsoft/onnxruntime-swift-package-manager) 1.24.2 (upstream commit b7fb7f7, tag `1.24.2-upstream`), kept while the upstream repository and download.onnxruntime.ai are unavailable. Tag `1.24.2` differs from upstream only in `Package.swift`: the two binary archive URLs point at this repository's release assets (re-zipped byte-identical contents, new checksums). Not affiliated with or endorsed by Microsoft. MIT licensed, as upstream.
+
 # Swift Package Manager for ONNX Runtime
 
 A light-weight repository for providing [Swift Package Manager (SPM)](https://www.swift.org/package-manager/) support for [ONNXRuntime](https://github.com/microsoft/onnxruntime). The ONNX Runtime native package is included as a binary dependency of the SPM package.
